@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+# Imagens geradas pelos scripts
+referencia.png
+referencia_antiga.png
+achado.png
+visto_*.png
+resultado.png
